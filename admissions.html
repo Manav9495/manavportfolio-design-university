@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admissions | MPDU</title>
+<meta name="description" content="Applications are open for the 2026–27 academic year. Apply online, review dates and fees, and meet the team on campus.">
+<meta name="theme-color" content="#670d27">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body>
+<div data-component="preloader"></div>
+<a class="skip-link" href="#main">Skip to content</a>
+<div data-component="nav"></div>
+<main id="main">
+
+<section class="page-hero">
+  <div class="container">
+    <nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span class="now">Admissions</span></nav>
+    <p class="eyebrow on-maroon">Join the 2026–27 Cohort</p>
+    <h1><span class="gold">Admissions</span></h1>
+    <p class="page-hero-sub">Applications are open for the 2026–27 academic year. Apply online, review dates and fees, and meet the team on campus.</p>
+  </div>
+</section>
+
+<section class="page-tabs" aria-label="Explore Admissions">
+  <div class="container">
+    <div class="tabs-toolbar">
+      <p class="tabs-meta"><span class="dot"></span><strong>5</strong> sections
+        <span class="tabs-default" data-mode-note>Pills by default (8 or fewer)</span></p>
+      <div class="layout-switch" role="group" aria-label="Tab navigation layout">
+        <button type="button" data-set-mode="pill" aria-pressed="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="8.5" width="9" height="7" rx="3.5"/><rect x="13" y="8.5" width="9" height="7" rx="3.5"/></svg> Pills</button>
+        <button type="button" data-set-mode="sidebar" aria-pressed="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M9 4v16"/></svg> Sidebar</button>
+      </div>
+    </div>
+    <div class="tab-system" data-tab-system data-mode="pill">
+      <div class="tab-rail">
+        <p class="tabnav-label" aria-hidden="true">On this page</p>
+        <div class="tab-nav" role="tablist" aria-label="Admissions sections" aria-orientation="horizontal">
+          <button class="tab-btn active" id="tab-apply" role="tab" aria-selected="true" aria-controls="panel-apply" data-tab="apply" tabindex="0"><span class="tnum">01</span>Apply Online</button><button class="tab-btn" id="tab-scholarships" role="tab" aria-selected="false" aria-controls="panel-scholarships" data-tab="scholarships" tabindex="-1"><span class="tnum">02</span>Scholarships</button><button class="tab-btn" id="tab-dates" role="tab" aria-selected="false" aria-controls="panel-dates" data-tab="dates" tabindex="-1"><span class="tnum">03</span>Important Dates</button><button class="tab-btn" id="tab-fees" role="tab" aria-selected="false" aria-controls="panel-fees" data-tab="fees" tabindex="-1"><span class="tnum">04</span>Fees & Eligibility</button><button class="tab-btn" id="tab-steps" role="tab" aria-selected="false" aria-controls="panel-steps" data-tab="steps" tabindex="-1"><span class="tnum">05</span>Admissions Steps</button>
+        </div>
+      </div>
+      <div class="tab-panels">
+        <article class="tab-panel" id="panel-apply" role="tabpanel" aria-labelledby="tab-apply" data-panel="apply"><header class="tp-head"><p class="tp-kicker">01 · Apply Online</p><h2>Apply Online</h2><p class="tp-lead">Ten minutes, four fields, one honest portfolio later. Start here.</p></header>
+      <div class="portal">
+        <h3>Admissions Portal</h3>
+        <p class="sub">Secure your place in the upcoming cohort.</p>
+        <hr>
+        <form id="admissionForm" novalidate>
+          <div class="form-row">
+            <label>First Name<input type="text" name="first" required autocomplete="given-name"></label>
+            <label>Last Name<input type="text" name="last" required autocomplete="family-name"></label>
+          </div>
+          <label>Email Address<input type="email" name="email" required autocomplete="email"></label>
+          <label>Program of Interest
+            <select name="program" id="programSelect" required>
+              <option value="">Select a program</option>
+              <option>B.Des Visual Communication</option>
+              <option>B.Des Product Design</option>
+              <option>B.Des Fashion Design</option>
+              <option>B.Des Animation & Film</option>
+              <option>B.Des Interaction Design (UX/UI)</option>
+              <option>B.Des Interior & Spatial Design</option>
+              <option>M.Des Design Innovation</option>
+              <option>B.Voc Creative Technologies</option>
+            </select>
+          </label>
+          <label>Additional Information <span class="opt">(Optional)</span>
+            <textarea name="message" rows="4" placeholder="Briefly describe your academic goals…"></textarea>
+          </label>
+          <p class="form-error" id="formError" role="alert"></p>
+          <button class="enroll-btn" type="submit" aria-label="Enroll now"><span class="arr">→</span><span class="txt">ENROLL NOW</span></button>
+        </form>
+      </div></article><article class="tab-panel" id="panel-scholarships" role="tabpanel" aria-labelledby="tab-scholarships" data-panel="scholarships"><header class="tp-head"><p class="tp-kicker">02 · Scholarships</p><h2>Scholarships</h2><p class="tp-lead">Merit, need and practice awards reviewed every admissions cycle.</p></header><div class="tp-grid"><div class="tp-card"><span class="tp-kicker">Merit</span><h3>Design Excellence</h3><p>Up to 100% tuition for top portfolio and interview scores.</p></div><div class="tp-card"><span class="tp-kicker">Need</span><h3>Access Grant</h3><p>Up to 60% tuition, assessed on family income and documents.</p></div><div class="tp-card"><span class="tp-kicker">Practice</span><h3>Studio Fellowship</h3><p>A stipend plus a paid studio assistantship in years 3–4.</p></div><div class="tp-card"><span class="tp-kicker">Special</span><h3>Women in Making</h3><p>Mentorship and 40% tuition support for women in product and spatial design.</p></div></div><div class="tp-table-wrap"><table class="tp-table"><thead><tr><th>Award</th><th>Amount</th><th>Who</th></tr></thead><tbody><tr><td>Design Excellence</td><td>100% tuition</td><td>Top 5 portfolio scores</td></tr><tr><td>Access Grant</td><td>Up to 60%</td><td>Need assessed</td></tr><tr><td>Studio Fellowship</td><td>Stipend + paid role</td><td>Years 3–4, by critique</td></tr><tr><td>Women in Making</td><td>40%</td><td>Product & spatial cohorts</td></tr></tbody></table></div></article><article class="tab-panel" id="panel-dates" role="tabpanel" aria-labelledby="tab-dates" data-panel="dates"><header class="tp-head"><p class="tp-kicker">03 · Important Dates</p><h2>Important Dates</h2><p class="tp-lead">The 2026–27 cycle runs September to June. Portfolios are reviewed on a rolling basis.</p></header><div class="tp-table-wrap"><table class="tp-table"><thead><tr><th>Milestone</th><th>Date</th><th>Note</th></tr></thead><tbody><tr><td>Application opens</td><td>01 Sep 2026</td><td>Online portal</td></tr><tr><td>Early portfolio deadline</td><td>15 Dec 2026</td><td>Priority scholarships</td></tr><tr><td>Regular application deadline</td><td>20 Mar 2027</td><td>All programmes</td></tr><tr><td>Interview & portfolio review</td><td>01–15 Apr 2027</td><td>On campus or online</td></tr><tr><td>Offers released</td><td>30 Apr 2027</td><td>Email + portal</td></tr><tr><td>Cohort begins</td><td>15 Jul 2027</td><td>Orientation week</td></tr></tbody></table></div></article><article class="tab-panel" id="panel-fees" role="tabpanel" aria-labelledby="tab-fees" data-panel="fees"><header class="tp-head"><p class="tp-kicker">04 · Fees & Eligibility</p><h2>Fees & Eligibility</h2><p class="tp-lead">One transparent fee, with scholarships that can bring it down to zero.</p></header><ul class="tp-list"><li><strong>Portfolio</strong><span>8–10 works — sketches, photos, code, anything honest. No polish required.</span></li><li><strong>Statement</strong><span>One page on what you want to make and why.</span></li><li><strong>Interview</strong><span>A conversation, not an interrogation, for shortlisted applicants.</span></li></ul><div class="tp-table-wrap"><table class="tp-table"><thead><tr><th>Program</th><th>Duration</th><th>Eligibility</th></tr></thead><tbody><tr><td>B.Des (all departments)</td><td>4 years</td><td>Class XII or equivalent, portfolio</td></tr><tr><td>M.Des Design Innovation</td><td>2 years</td><td>Bachelor's degree, 2+ years practice preferred</td></tr><tr><td>B.Voc Creative Technologies</td><td>3 years</td><td>Class XII, portfolio or work sample</td></tr><tr><td>International applicants</td><td>Varies</td><td>Equivalent qualification, English proficiency</td></tr></tbody></table></div><dl class="tp-facts"><div><dt>Application fee</dt><dd>₹1,200</dd></div><div><dt>Annual tuition</dt><dd>₹4.8 lakh</dd></div><div><dt>Hostel (optional)</dt><dd>₹1.6 lakh</dd></div><div><dt>Scholarships</dt><dd>Up to 100%</dd></div></dl></article><article class="tab-panel" id="panel-steps" role="tabpanel" aria-labelledby="tab-steps" data-panel="steps"><header class="tp-head"><p class="tp-kicker">05 · Admissions Steps</p><h2>Admissions Steps</h2><p class="tp-lead">Three steps, one conversation, seven working days to an offer.</p></header><ul class="tp-list"><li><strong>01 · Apply online</strong><span>Tell us who you are and what you want to design. Takes under 10 minutes.</span></li><li><strong>02 · Portfolio review</strong><span>Share 8–10 works. We look for curiosity and honest making, not finish.</span></li><li><strong>03 · Interview & offer</strong><span>A conversation with faculty. Offers follow within seven working days.</span></li></ul><blockquote class="tp-quote">The admissions process was seamless, reflecting the high standards and thoughtful design of the entire university experience.<footer>Aarav Sharma, Alumni '23</footer></blockquote><div class="tp-ctas"><a class="btn btn-outline-maroon" href="mailto:admissions@mpdu.edu">admissions@mpdu.edu</a><a class="btn btn-gold" href="contact.html">Plan a campus visit</a></div></article>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<div data-component="awards" data-variant="light"></div>
+<div data-component="footer"></div>
+
+<!-- Success -->
+<div class="overlay" id="successModal" role="dialog" aria-modal="true" aria-label="Application submitted" hidden>
+  <div class="modal-card">
+    <div class="success-icon">✓</div>
+    <h3>Application Received</h3>
+    <p id="successText"></p>
+    <p class="success-ref" id="successRef"></p>
+    <button class="btn btn-gold" id="successClose">Wonderful →</button>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="components.js"></script>
+<script src="animations.js"></script>
+<script src="script.js"></script>
+<script src="pages.js"></script>
+</body>
+</html>

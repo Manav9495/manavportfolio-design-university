@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MPDU — Manavportfolio Design University | Visionary Leadership, Global Impact</title>
+<meta name="description" content="Manavportfolio Design University (MPDU) is an autonomous design institution in Mumbai's Design District. Explore departments, programs, placements, alumni, campus life and admissions.">
+<meta name="theme-color" content="#670d27">
+<link rel="icon" type="image/svg+xml" href="favicon.svg"><rect width='100' height='100' rx='14' fill='%23670d27'/><text x='50' y='66' font-size='44' text-anchor='middle' fill='%23eec25a' font-family='Georgia' font-weight='bold'>M</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div data-component="preloader"></div>
+<a class="skip-link" href="#home">Skip to content</a>
+
+<div data-component="nav"></div>
+
+<main>
+<!-- ═══ HERO (full-bleed campus image, oversized wordmark, editorial bottom line) ═══ -->
+<section class="hero" id="home">
+  <div class="hero-media" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=2200&auto=format&fit=crop" alt="" fetchpriority="high" decoding="async">
+  </div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-wordmark" aria-hidden="true">MPDU</div>
+  <div class="container hero-inner">
+    <p class="hero-welcome reveal">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4 2 8.5 12 13l10-4.5L12 4Z" fill="currentColor"/><path d="M6 10.8v4.4c0 1.9 2.7 3.3 6 3.3s6-1.4 6-3.3v-4.4" stroke="currentColor" stroke-width="1.6"/><path d="M22 9v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      Welcome to MPDU
+    </p>
+    <h2 class="hero-title reveal">Leading the Way in<br>Design Education</h2>
+  </div>
+  <button class="hero-film reveal" id="campusTourBtn">
+    <span class="hero-film-ring" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+    <span class="hero-film-copy"><strong>Campus Tour</strong><small>2:14 · Design District, Mumbai</small></span>
+  </button>
+</section>
+
+<!-- ═══ AT A GLANCE (stats strip, its own section) ═══ -->
+<section class="glance" aria-label="MPDU at a glance">
+  <div class="container">
+    <div class="glance-inner reveal">
+      <div class="glance-lead">
+        <p class="glance-num"><span class="counter" data-target="1600">0</span><span class="plus">+</span></p>
+        <p class="glance-label">Design Minds on Campus</p>
+      </div>
+      <div class="glance-cell"><strong>8+</strong><span>Programs</span></div>
+      <div class="glance-cell"><strong>45+</strong><span>Cities</span></div>
+      <div class="glance-cell"><strong>92%</strong><span>Placed</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PULSE BAND (cream; live campus board) ═══ -->
+<section class="pulse-band" id="pulse">
+  <div class="container">
+    <div class="pulse-intro reveal">
+      <p class="eyebrow">Live from Campus</p>
+      <h2 class="sec-title">The Pulse of <span class="gold">MPDU</span></h2>
+      <p>Admissions bulletins, quick facts and announcements — updated weekly, all in one place.</p>
+    </div>
+
+    <!-- Tabbed live campus board -->
+    <div class="pulse reveal">
+      <div class="pulse-head">
+        <span class="pulse-title"><i></i> LIVE CAMPUS BOARD</span>
+        <div class="pulse-tabs" role="tablist" aria-label="Dashboard panels">
+          <button class="active" data-panel="pAdm" id="tabAdm" role="tab" aria-selected="true" aria-controls="pAdm">Admissions</button>
+          <button data-panel="pGlance" id="tabGlance" role="tab" aria-selected="false" aria-controls="pGlance">Quick Glance</button>
+          <button data-panel="pAnn" id="tabAnn" role="tab" aria-selected="false" aria-controls="pAnn">Announcements</button>
+        </div>
+      </div>
+      <div class="pulse-panel active" id="pAdm" role="tabpanel" aria-labelledby="tabAdm">
+        <ul>
+          <li><span>Admission Enquiry Form</span><span class="new-pill">NEW</span></li>
+          <li><span>Follow MPDU Design District channel</span><span class="new-pill">NEW</span></li>
+          <li><span>Admission Counselling & Campus Tour Registration</span><span class="new-pill">NEW</span></li>
+          <li><span>Portfolio Submission Guidelines 2026–27</span><span class="new-pill">NEW</span></li>
+          <li><span>Scholarship Test Registration</span><span class="new-pill">NEW</span></li>
+          <li><span>Hostel Application Portal Opens</span><span class="new-pill">NEW</span></li>
+        </ul>
+      </div>
+      <div class="pulse-panel" id="pGlance" role="tabpanel" aria-labelledby="tabGlance">
+        <ul>
+          <li><span>Design Scholarships / Fellowship Schemes</span><span class="new-pill">NEW</span></li>
+          <li><span>IIC-MPDU Innovation Cell</span></li>
+          <li><span>MPDU in Media</span><span class="new-pill">NEW</span></li>
+          <li><span>Academic Calendar 2026–27</span></li>
+          <li><span>Research & Publications</span><span class="new-pill">NEW</span></li>
+          <li><span>International Exchange Partners</span></li>
+        </ul>
+      </div>
+      <div class="pulse-panel" id="pAnn" role="tabpanel" aria-labelledby="tabAnn">
+        <ul>
+          <li><span>Temporary time table July 2026</span><span class="new-pill">NEW</span></li>
+          <li><span>Staff Recruitment Advertisement</span><span class="new-pill">NEW</span></li>
+          <li><span>Commencement of Academic Term</span><span class="new-pill">NEW</span></li>
+          <li><span>Fees Notice for the A.Y. 2026–27</span><span class="new-pill">NEW</span></li>
+          <li><span>University Examination Timetable — Summer 2026</span><span class="new-pill">NEW</span></li>
+          <li><span>Student Activities Rule Book 2026–27</span><span class="new-pill">NEW</span></li>
+        </ul>
+      </div>
+      <button class="pulse-foot" id="dashEnterBtn">Explore admissions <span>→</span></button>
+    </div>
+  </div>
+</section>
+
+<div data-component="awards" data-variant="dark"></div>
+
+<!-- ═══ LEGACY (editorial split + stats band) ═══ -->
+<section class="section legacy" id="about">
+  <div class="container">
+    <div class="legacy-top">
+      <div class="legacy-copy reveal">
+        <p class="eyebrow">About Us</p>
+        <h2 class="sec-title">A Legacy of Purposeful <span class="gold">Education</span></h2>
+        <p>Manavportfolio Design University (MPDU) stands as a beacon of academic excellence and innovation in the heart of the Design District.</p>
+        <p>Recognised as a premier autonomous design institution, MPDU has consistently set the standard for creative education since its establishment in 2012 — blending rigorous foundations with studio-based, hands-on learning.</p>
+        <p>Our scholars learn by making: real briefs, real clients, and real critiques from industry mentors who shape the curriculum every single year.</p>
+        <p class="legacy-sign">— The MPDU Community</p>
+        <a class="btn btn-green" href="#departments">View More →</a>
+      </div>
+      <figure class="legacy-photo reveal">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=1200&auto=format&fit=crop" alt="MPDU students collaborating on a project" loading="lazy" decoding="async">
+        <figcaption><strong>Studio Culture</strong><span>1,600+ students, one shared making table.</span></figcaption>
+      </figure>
+    </div>
+    <div class="stats-band reveal">
+      <div class="stat-cell"><p class="stat-num"><span class="counter" data-target="25000">0</span><span class="plus">+</span></p><p class="stat-label">Alumni Network</p><p>A global network of designers shaping 45+ cities.</p></div>
+      <div class="stat-cell"><p class="stat-num"><span class="counter" data-target="8">0</span><span class="plus">+</span></p><p class="stat-label">Programs</p><p>Eight full-time programs across six schools of design.</p></div>
+      <div class="stat-cell"><p class="stat-num"><span class="counter" data-target="23">0</span><span class="plus">+</span></p><p class="stat-label">Studios & Labs</p><p>Dedicated studios, labs and critique spaces on campus.</p></div>
+      <div class="stat-cell"><p class="stat-num"><span class="counter" data-target="1600">0</span><span class="plus">+</span></p><p class="stat-label">Students</p><p>A vibrant community learning, making and exhibiting together.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ DEPARTMENTS INDEX (expanding rows) ═══ -->
+<section class="section maroon-band dept-index" id="departments">
+  <div class="container">
+    <div class="dept-index-head reveal">
+      <p class="eyebrow on-maroon">Our Departments</p>
+      <div class="dept-index-headrow">
+        <h2 class="sec-title on-maroon-title">Our <span class="gold">Departments</span></h2>
+        <p class="dept-index-desc">Six schools and one shared foundation year. Open a department to meet its studios, labs and people.</p>
+      </div>
+    </div>
+    <div class="dept-accordion reveal" id="deptAccordion"></div>
+    <div class="dept-index-foot reveal">
+      <p>Not sure where to begin? Every student starts in the foundation studio.</p>
+      <a class="btn btn-gold" href="departments.html">Explore all departments →</a>
+    </div>
+  </div>
+</section>
+
+<div data-component="awards" data-variant="light" data-direction="right"></div>
+
+<!-- ═══ RECRUITERS double marquee ═══ -->
+<section class="section" style="padding-top:64px;padding-bottom:64px">
+  <div class="container">
+    <div class="recruiters-head reveal">
+      <div>
+        <p class="eyebrow">Our Recruiters</p>
+        <h2 class="sec-title recruiters-title">Powered by leading recruiters<br><span class="gold">Driven by Excellence</span></h2>
+      </div>
+      <p style="max-width:38ch;font-size:.98rem;color:#66706a">Our Training & Placement Cell is mentored by industry leaders from global giants, ensuring our curriculum stays ahead of the curve.</p>
+    </div>
+    <div class="marquee-shell reveal" aria-label="Leading recruiters">
+      <div class="logo-row" data-logos>
+        <span class="rlogo hp">hp</span><span class="rlogo nse">◎ NSE</span><span class="rlogo zs">▥ ZS</span><span class="rlogo rbs">✳ RBS</span><span class="rlogo hsbc">HSBC ⬣</span><span class="rlogo cap">Capgemini</span>
+      </div>
+      <div class="logo-row reverse" data-logos>
+        <span class="rlogo amz">amazon</span><span class="rlogo sap">SAP</span><span class="rlogo infy">Infosys</span><span class="rlogo parker">— Parker</span><span class="rlogo zs">Odessa Technologies</span><span class="rlogo cap">General Mills</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PLACEMENTS (interactive alumni map) ═══ -->
+<section class="section maroon-band placements" id="placements" style="padding-top:64px">
+  <div class="container">
+    <div class="placements-head reveal">
+      <p class="eyebrow on-maroon">Placement Highlights</p>
+      <div class="placements-headrow">
+        <h2 class="sec-title on-maroon-title">From Campus to <span class="gold">Global Impact</span></h2>
+        <p class="placements-desc">Our Training &amp; Placement Cell is mentored by industry leaders from global giants. Select a city on the map to meet its mentor.</p>
+      </div>
+    </div>
+    <div class="city-row reveal" id="cityRow" role="tablist" aria-label="Alumni cities"></div>
+    <div class="map-stage reveal">
+      <div class="map-canvas" id="mapCanvas">
+        <div class="map-tools">
+          <button id="mapIn" aria-label="Zoom map in">+</button>
+          <button id="mapOut" aria-label="Zoom map out">−</button>
+          <button id="mapReset" aria-label="Reset map"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></button>
+        </div>
+        <div class="leaflet-map" id="leafletMap" aria-label="World map of MPDU alumni cities"></div>
+        <div class="map-detail" id="mapDetail" aria-live="polite">
+          <p class="md-label" id="tipLabel">NASA HEADQUARTERS</p>
+          <div class="md-person"><img id="tipImg" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=160&auto=format&fit=crop" alt=""><div><strong id="tipName">Dr. Amara Kaur</strong><span id="tipRole">Senior Research Scientist</span></div></div>
+          <div class="md-foot"><span id="tipCity">Washington D.C. Alumni</span><b id="tipCount">5,240</b></div>
+        </div>
+        <p class="map-hint">Drag to pan · scroll to zoom · select a pin</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div data-component="awards" data-variant="dark"></div>
+
+<!-- ═══ ALUMNI (expanding portrait rail) ═══ -->
+<section class="section alumni" id="alumni" style="padding-bottom:0">
+  <div class="container">
+    <div class="alumni-head reveal">
+      <p class="eyebrow">Distinguished Alumni</p>
+      <div class="alumni-headrow">
+        <h2 class="sec-title">Distinguished <span class="gold">Alumni</span></h2>
+        <p class="alumni-desc">Celebrating the visionary leaders, innovators and changemakers shaping the future across the globe. Select an alumnus to spotlight their story.</p>
+      </div>
+    </div>
+    <div class="alumni-rail reveal" id="alumniRail" role="tablist" aria-label="Distinguished alumni"></div>
+  </div>
+  <div class="alumni-stats">
+    <div class="container">
+      <div class="astat"><p class="num">25k+</p><h3>Alumni in India</h3><p>A nationwide network of professionals across all major industries.</p></div>
+      <div class="astat"><p class="num">45+</p><h3>Indian Cities</h3><p>Active chapters and communities spanning the country.</p></div>
+      <div class="astat"><p class="num">15</p><h3>National Award Winners</h3><p>Recognized for groundbreaking contributions to science and peace.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ GALLERY (infinite image scroller) ═══ -->
+<section class="section maroon-band gallery-scroll" id="gallery">
+  <div class="container">
+    <div class="gallery-head reveal">
+      <p class="eyebrow on-maroon">Campus Life</p>
+      <div class="gallery-headrow">
+        <h2 class="sec-title on-maroon-title">Capturing <span class="gold">Excellence</span></h2>
+        <p class="gallery-desc">Explore our world-class campus dedicated to advancing knowledge, fostering innovation, and preparing the next generation of leaders.</p>
+      </div>
+    </div>
+    <div class="filter-row gallery-filters reveal" id="galleryFilters" role="group" aria-label="Gallery filters">
+      <button class="filter-btn active" data-filter="all">All Frames</button>
+      <button class="filter-btn" data-filter="campus">Campus</button>
+      <button class="filter-btn" data-filter="studios">Studios</button>
+      <button class="filter-btn" data-filter="life">Student Life</button>
+      <button class="filter-btn" data-filter="exhibitions">Exhibitions</button>
+    </div>
+  </div>
+  <div class="g-scroller reveal" id="gScroller" aria-label="Campus gallery"></div>
+  <div class="container">
+    <p class="gallery-hint">Hover to pause · click any frame to open it · ← → to browse</p>
+  </div>
+</section>
+
+<div data-component="awards" data-variant="light" data-direction="right"></div>
+
+<!-- ═══ VOICES (cinematic stage + filmstrip) ═══ -->
+<section class="section voices" id="voices">
+  <div class="container">
+    <div class="voices-head reveal">
+      <p class="eyebrow">Campus Life</p>
+      <div class="voices-headrow">
+        <h2 class="sec-title">Voices of <span class="gold">MPDU</span></h2>
+        <p class="voices-desc">Hear directly from our students as they share their experiences, achievements, campus life and career journeys.</p>
+      </div>
+    </div>
+    <div class="voice-stage reveal">
+      <article class="voice-hero">
+        <img id="featuredImg" src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?q=80&w=1600&auto=format&fit=crop" alt="Inside the Athenaeum library hall" loading="lazy" decoding="async">
+        <div class="voice-shade" aria-hidden="true"></div>
+        <div class="voice-copy">
+          <p class="voice-tag"><span class="play-dot" aria-hidden="true"></span> Featured story</p>
+          <h3 id="featuredTitle">The Future of Archival Science:<br>Inside the Athenaeum</h3>
+          <p id="featuredDesc">Discover how MPDU researchers are pioneering new methods in digital preservation, turning centuries of history into interactive, accessible data for scholars worldwide.</p>
+          <button class="btn btn-gold" id="watchBtn">Watch full video</button>
+        </div>
+        <div class="voice-tally" aria-hidden="true"><b id="voiceIndex">01</b><span>/ 04</span></div>
+      </article>
+      <div class="voice-reel" id="voiceReel" role="tablist" aria-label="More films"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ LATEST (newspaper front page) ═══ -->
+<section class="section maroon-band latest" id="news">
+  <div class="container">
+    <div class="latest-head reveal">
+      <p class="eyebrow on-maroon">What's New</p>
+      <div class="latest-headrow">
+        <h2 class="sec-title on-maroon-title">Latest at <span class="gold">MPDU</span></h2>
+        <p class="latest-desc">Stay updated with campus events, student achievements, workshops, research activities and institutional announcements.</p>
+      </div>
+    </div>
+    <div class="paper reveal">
+      <div class="paper-top">
+        <span class="paper-brand">The MPDU Record</span>
+        <span class="paper-meta">Design District, Mumbai · Issue 04 · 2026</span>
+      </div>
+      <div class="paper-grid">
+        <article class="paper-lead">
+          <div class="paper-lead-img"><img id="newsImg" src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1200&auto=format&fit=crop" alt="New AI laboratory visualisation" loading="lazy" decoding="async"></div>
+          <div class="paper-lead-body">
+            <p class="news-meta"><span class="cat" id="newsCat">INNOVATION</span><span class="sep">|</span><span id="newsDate">February 04, 2026</span></p>
+            <h3 id="newsTitle">The Future of AI in Education: MPDU's New AI Lab</h3>
+            <p id="newsText">A groundbreaking facility opens its doors, aiming to redefine how design students learn, create and collaborate with intelligent tools — with supervised access for every department from day one.</p>
+            <span class="paper-read">Read the full story →</span>
+          </div>
+        </article>
+        <div class="paper-rows" id="newsRows" aria-label="Choose a news story"></div>
+      </div>
+      <div data-component="stay-bar"></div>
+    </div>
+  </div>
+</section>
+
+<div data-component="awards" data-variant="dark"></div>
+
+<!-- ═══ ADMISSIONS flipped: form left, story right ═══ -->
+<section class="section admissions" id="admissions">
+  <div class="container adm-grid">
+    <div class="portal reveal">
+      <h3>Admissions Portal</h3>
+      <p class="sub">Secure your place in the upcoming cohort.</p>
+      <hr>
+      <form id="admissionForm" novalidate>
+        <div class="form-row">
+          <label>First Name<input type="text" name="first" required autocomplete="given-name"></label>
+          <label>Last Name<input type="text" name="last" required autocomplete="family-name"></label>
+        </div>
+        <label>Email Address<input type="email" name="email" required autocomplete="email"></label>
+        <label>Program of Interest
+          <select name="program" id="programSelect" required>
+            <option value="">Select a program</option>
+            <option>B.Des Visual Communication</option>
+            <option>B.Des Product Design</option>
+            <option>B.Des Fashion Design</option>
+            <option>B.Des Animation & Film</option>
+            <option>B.Des Interaction Design (UX/UI)</option>
+            <option>B.Des Interior & Spatial Design</option>
+            <option>M.Des Design Innovation</option>
+            <option>B.Voc Creative Technologies</option>
+          </select>
+        </label>
+        <label>Additional Information <span class="opt">(Optional)</span>
+          <textarea name="message" rows="4" placeholder="Briefly describe your academic goals…"></textarea>
+        </label>
+        <p class="form-error" id="formError" role="alert"></p>
+        <button class="enroll-btn" type="submit" aria-label="Enroll now"><span class="arr">→</span><span class="txt">Enroll now</span></button>
+      </form>
+    </div>
+
+    <div class="adm-right reveal">
+      <h2 class="sec-title">Start Your <span class="gold">Enrollment</span></h2>
+      <p class="lead">Join a legacy of excellence. Manavportfolio Design University offers unparalleled opportunities for intellectual growth, professional networking, and visionary leadership. Take the first step towards shaping your future.</p>
+      <div class="adm-steps">
+        <div class="adm-step"><span class="step-num">01</span><div><h3>Apply Online</h3><p>Tell us who you are and what you want to design. Takes under 10 minutes.</p></div></div>
+        <div class="adm-step"><span class="step-num">02</span><div><h3>Portfolio Review</h3><p>Share 8–10 works — sketches, photos, code, anything honest. No polish required.</p></div></div>
+        <div class="adm-step"><span class="step-num">03</span><div><h3>Interview & Offer</h3><p>A conversation, not an interrogation. Offers follow within 7 working days.</p></div></div>
+      </div>
+      <div class="adm-quote">
+        <blockquote>"The admissions process was seamless, reflecting the high standards and thoughtful design of the entire university experience."</blockquote>
+        <p class="who"><strong>Aarav Sharma</strong><span>ALUMNI '23</span></p>
+      </div>
+      <p class="copy-line">Admissions office: <button class="copy-email-btn" data-copy="admissions@mpdu.edu">admissions@mpdu.edu</button><br>Helpline: +91 98765 43210 · Mon–Sat, 9 AM – 6 PM</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<div data-component="footer"></div>
+
+<!-- Lightbox -->
+<div class="overlay" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery image viewer" hidden>
+  <button class="overlay-close" id="lightboxClose" aria-label="Close viewer">✕</button>
+  <button class="overlay-nav" id="lightboxPrev" aria-label="Previous image" style="justify-self:end">←</button>
+  <figure><img id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt=""><figcaption id="lightboxCaption"></figcaption></figure>
+  <button class="overlay-nav" id="lightboxNext" aria-label="Next image">→</button>
+</div>
+
+<!-- Film player -->
+<div class="overlay" id="videoModal" role="dialog" aria-modal="true" aria-label="Campus tour film player" hidden>
+  <div class="modal-card player-card">
+    <button class="overlay-close" id="videoClose" aria-label="Close player">✕</button>
+    <div class="player">
+      <img id="playerImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="">
+      <button class="player-toggle" id="playerToggle" aria-label="Play or pause">▶</button>
+      <div class="player-bar"><span id="playerProgress"></span></div>
+      <p class="player-time"><span id="playerTime">00:00</span> / 12:45 · MPDU Films</p>
+    </div>
+    <h3 id="playerTitle"></h3>
+    <p id="playerDesc"></p>
+  </div>
+</div>
+
+<!-- Success -->
+<div class="overlay" id="successModal" role="dialog" aria-modal="true" aria-label="Application submitted" hidden>
+  <div class="modal-card">
+    <div class="success-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></div>
+    <h3>Application Received</h3>
+    <p id="successText"></p>
+    <p class="success-ref" id="successRef"></p>
+    <button class="btn btn-gold" id="successClose">Wonderful →</button>
+  </div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="components.js"></script>
+<script src="animations.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
