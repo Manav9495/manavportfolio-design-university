@@ -7,6 +7,8 @@ wordmark, editorial bottom line). **Every section is redesigned fresh** — new
 layouts and interactions — while keeping the reference's maroon `#670d27` + gold
 `#d9a21b` identity and Playfair serif type.
 
+> **Property of [manavportfolio.in](https://manavportfolio.in)** · Designed and built by Manav Tyagi.
+
 ## Run it
 ```bash
 python3 -m http.server 8000   # then http://localhost:8000
