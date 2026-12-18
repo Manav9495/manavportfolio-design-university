@@ -71,3 +71,9 @@ MPDU is fictional; people, stats and contacts are invented for this project.
 Imagery is generic campus/studio photography (Unsplash). The map uses Leaflet with
 OpenStreetMap/CARTO tiles, so tiles need a network connection. The reference PNG
 contributed structure, colours and typography — layouts were redesigned fresh.
+
+## Skills
+
+Project skills live in [`skills/`](skills/) at the root of this project. Add new
+skills and updates there first; they are later synced into the main rule book,
+[`manavportfoliio.in-rull-book`](https://github.com/Manav9495/manavportfoliio.in-rull-book).
