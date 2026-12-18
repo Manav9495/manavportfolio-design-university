@@ -1,5 +1,7 @@
 # MPDU — Manavportfolio Design University
 
+> **Skills:** managed from the central book `manavportfoliio.in-rull-book` — the source of truth for every skill. Don't edit `skills/` here; update the book and run `node scripts/sync-skills.mjs --apply`.
+
 An imaginary design university created by Manavportfolio. Content and structure follow
 the shared reference university website (`frcrce-Design-(New Color Combination) (V2).png`),
 with the hero composition inspired by `Landing Page.png` (cinematic photo, oversized
