@@ -1,6 +1,6 @@
 # MPDU — Manavportfolio Design University
 
-> **Skills:** managed from the central book `manavportfoliio.in-rull-book` — the source of truth for every skill. Don't edit `skills/` here; update the book and run `node scripts/sync-skills.mjs --apply`.
+> **Skills:** managed from the central book `Manav-Design-Rull-Book` — the source of truth for every skill. Don't edit `skills/` here; update the book and run `node scripts/sync-skills.mjs --apply`.
 
 An imaginary design university created by Manavportfolio. Content and structure follow
 the shared reference university website (`frcrce-Design-(New Color Combination) (V2).png`),
@@ -78,4 +78,4 @@ contributed structure, colours and typography — layouts were redesigned fresh.
 
 Project skills live in [`skills/`](skills/) at the root of this project. Add new
 skills and updates there first; they are later synced into the main rule book,
-[`manavportfoliio.in-rull-book`](https://github.com/Manav9495/manavportfoliio.in-rull-book).
+[`Manav-Design-Rull-Book`](https://github.com/Manav9495/Manav-Design-Rull-Book).
