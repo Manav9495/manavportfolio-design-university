@@ -90,7 +90,7 @@ skills and updates there first; they are later synced into the main rule book,
 ## Licences
 
 This repository is governed by the licence in the root [`LICENSE`](LICENSE) file
-(ManavPortfolio Proprietary). Other Manav Portfolio licences are maintained on the
+(PolyForm Noncommercial 1.0.0). Other Manav Portfolio licences are maintained on the
 portfolio and apply only as described for this project below — they do not all
 govern the same files at the same time.
 
@@ -103,4 +103,6 @@ govern the same files at the same time.
 
 For licensing or collaboration enquiries, write to
 [contact@manavportfolio.in](mailto:contact@manavportfolio.in).
+
+Copyright (c) 2026 Manav Tyagi · [manavportfolio.in](https://manavportfolio.in) · contact@manavportfolio.in
 
